@@ -1,0 +1,4 @@
+.vscode
+SpamAssassin
+enron_spam_data.csv
+model/__pycache__
