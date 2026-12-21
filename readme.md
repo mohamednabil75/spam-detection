@@ -30,8 +30,7 @@ The project uses the SpamAssassin public email dataset, containing spam and legi
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd YOUR_PROJECT_NAME
+git clone https://github.com/mohamednabil75/spam-detection
 ```
 
 Install dependencies:
