@@ -75,12 +75,20 @@ streamlit run app.py
 ```text
 project/
 ├── model/
-│   └── predict.py
-├── preprocessing/
+│   ├── CleaningData.py
+│   ├── LoadDataset.py
+│   ├── __init__.py
+│   ├── best_model.pkl
+│   ├── modeling.py
+│   ├── predict.py
+│   └── vectorizer.pkl
+├── .gitignore
+├── analysis.ipynb
 ├── app.py
-├── requirements.txt
-└── README.md
+├── readme.md
+└── requirements.txt
 ```
-
+## Live Demo
+  ```link https://spam-detection-application-nabil-e.streamlit.app/ ```
 ## Author
 mohamed nabil
