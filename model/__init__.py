@@ -1,2 +1,3 @@
 
-from model.CleaningData import pipeline
+from .CleaningData import pipeline
+from .predict import predict
