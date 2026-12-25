@@ -17,7 +17,7 @@ The project uses TF-IDF for text feature extraction and Multinomial Naive Bayes 
 - Python
 - Pandas
 - Scikit-learn
-- NLTK / spaCy (if used)
+- NLTK 
 - FastAPI
 - Uvicorn
 - Streamlit
@@ -70,17 +70,28 @@ streamlit run app.py
 - **Classification Algorithm:** Multinomial Naive Bayes.
 - **Text Features:** Unigrams and bigrams.
 
+
+
 ## Project Structure
 
 ```text
 project/
 ├── model/
-│   └── predict.py
-├── preprocessing/
+│   ├── CleaningData.py
+│   ├── LoadDataset.py
+│   ├── __init__.py
+│   ├── best_model.pkl
+│   ├── modeling.py
+│   ├── predict.py
+│   └── vectorizer.pkl
+├── .gitignore
+├── analysis.ipynb
 ├── app.py
-├── requirements.txt
-└── README.md
+├── readme.md
+└── requirements.txt
 ```
+## Live Demo
+  https://spam-detection-application-nabil-e.streamlit.app/ 
 
 ## Author
 mohamed nabil
