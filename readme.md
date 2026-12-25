@@ -17,9 +17,7 @@ The project uses TF-IDF for text feature extraction and Multinomial Naive Bayes 
 - Python
 - Pandas
 - Scikit-learn
-- NLTK 
-- FastAPI
-- Uvicorn
+- NLTK
 - Streamlit
 
 ## Dataset
