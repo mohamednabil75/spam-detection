@@ -17,9 +17,7 @@ The project uses TF-IDF for text feature extraction and Multinomial Naive Bayes 
 - Python
 - Pandas
 - Scikit-learn
-- NLTK / spaCy (if used)
-- FastAPI
-- Uvicorn
+- NLTK 
 - Streamlit
 
 ## Dataset
@@ -41,25 +39,9 @@ pip install -r requirements.txt
 
 ## Usage
 
-### 1. Run the FastAPI server
 
-```bash
-uvicorn model.predict:app --reload --port 8000
-```
 
-The API will be available at:
-
-```text
-http://127.0.0.1:8000
-```
-
-API documentation:
-
-```text
-http://127.0.0.1:8000/docs
-```
-
-### 2. Run the Streamlit application
+### 1. Run the Streamlit application
 
 ```bash
 streamlit run app.py
@@ -75,11 +57,18 @@ streamlit run app.py
 ```text
 project/
 ├── model/
-│   └── predict.py
-├── preprocessing/
+│   ├── CleaningData.py
+│   ├── LoadDataset.py
+│   ├── __init__.py
+│   ├── best_model.pkl
+│   ├── modeling.py
+│   ├── predict.py
+│   └── vectorizer.pkl
+├── .gitignore
+├── analysis.ipynb
 ├── app.py
-├── requirements.txt
-└── README.md
+├── readme.md
+└── requirements.txt
 ```
 
 ## Author
