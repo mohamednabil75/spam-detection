@@ -3,7 +3,7 @@
 ## Overview
 A machine learning project that classifies emails as **Spam** or **Not Spam** using Natural Language Processing (NLP) techniques.
 
-The project uses TF-IDF for text feature extraction and Multinomial Naive Bayes for classification. It also provides an API using FastAPI and a user interface using Streamlit.
+The project uses TF-IDF for text feature extraction and Multinomial Naive Bayes for classification. It also provides an user interface using Streamlit.
 
 ## Features
 - Email text preprocessing.
