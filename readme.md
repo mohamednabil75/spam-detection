@@ -89,6 +89,6 @@ project/
 └── requirements.txt
 ```
 ## Live Demo
-  ```link https://spam-detection-application-nabil-e.streamlit.app/ ```
+  https://spam-detection-application-nabil-e.streamlit.app/ 
 ## Author
 mohamed nabil
