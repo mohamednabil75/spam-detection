@@ -90,8 +90,7 @@ project/
 ├── readme.md
 └── requirements.txt
 ```
-## Live Demo
-  https://spam-detection-application-nabil-e.streamlit.app/ 
+ 
 
 ## Author
 mohamed nabil
